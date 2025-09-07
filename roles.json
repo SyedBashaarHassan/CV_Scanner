@@ -1,0 +1,21 @@
+{
+    "manager": {
+        "skills": [
+            "python",
+            "sql",
+            "java"
+        ],
+        "tools": [
+            "chatgpt",
+            "vs code"
+        ],
+        "degrees": [
+            "bs",
+            "ms"
+        ],
+        "experience": {
+            "min": 5,
+            "max": 10
+        }
+    }
+}

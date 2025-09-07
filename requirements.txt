@@ -1,0 +1,6 @@
+spacy==3.8.2
+PyMuPDF==1.24.9
+rapidfuzz==3.9.7
+pytesseract==0.3.13
+Pillow==11.0.0
+
